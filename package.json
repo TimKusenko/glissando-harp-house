@@ -1,0 +1,23 @@
+{
+  "name": "glissando-harp-house",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node serve.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "tsc --noEmit --target es2022 --module esnext --moduleResolution bundler --strict --skipLibCheck src/*.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/three": "^0.187.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}

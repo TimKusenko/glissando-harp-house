@@ -1,0 +1,106 @@
+{
+  "agb": {
+    "title": "AGB",
+    "description": "AGB und weiterführende Informationen von Glissando, Fachzentrum für Harfe in Röttenbach."
+  },
+  "ankauf": {
+    "title": "Ankauf von Harfen",
+    "description": "Glissando kauft auch gebrauchte Harfen an, sofern sie spielbar sind oder spielbar gemacht werden können."
+  },
+  "ausstellung": {
+    "title": "Ausstellung & virtueller Rundgang",
+    "description": "Die Glissando Harfenausstellung in Röttenbach entdecken: Konzert- und Hakenharfen, Noten und Zubehör. Besuche nach Terminvereinbarung."
+  },
+  "beratung": {
+    "title": "Wissen & Beratung",
+    "description": "Harfentypen, Besaitungen, Harfe lernen, Erste Hilfe, Ankauf und Finanzierung: die Glissando Beratung auf einen Blick."
+  },
+  "besaitungen": {
+    "title": "Besaitungen",
+    "description": "Metall, Darm, Nylon und Fluorcarbon haben unterschiedliche Eigenschaften. Die passende Besaitung gehört zum Gesamtkonzept Ihrer Harfe."
+  },
+  "datenschutz": {
+    "title": "Datenschutz",
+    "description": "Datenschutz und weiterführende Informationen von Glissando, Fachzentrum für Harfe in Röttenbach."
+  },
+  "erste-hilfe": {
+    "title": "Erste Hilfe für Ihre Harfe",
+    "description": "Antworten auf häufige Fragen zum Stimmen, zur Ersatzsaitenbestellung und zum Saitenwechsel. Originalanleitungen von Glissando."
+  },
+  "ferienhaus": {
+    "title": "Ferienhaus",
+    "description": "Verbinden Sie eine längere Anreise nach Glissando mit erholsamen Tagen im fränkischen Seenland."
+  },
+  "finanzierung": {
+    "title": "Finanzierung",
+    "description": "Der Kauf einer Harfe ist eine Investition. Glissando bietet als kleiner Familienbetrieb selbst keine langfristige Finanzierung an."
+  },
+  "harfe-lernen": {
+    "title": "Harfe lernen",
+    "description": "Kinder und Erwachsene können Harfe lernen. Unterricht, ein passendes Instrument und regelmäßige Übezeit helfen beim Einstieg."
+  },
+  "harfen": {
+    "title": "Harfen entdecken",
+    "description": "Persönliche Harfenberatung bei Glissando. Finden Sie Ihren Klang und besprechen Sie Instrumentenauswahl und Mietmöglichkeiten."
+  },
+  "harfenbau": {
+    "title": "Harfenmanufaktur Bernadette Kerscher",
+    "description": "Individueller Hakenharfenbau bei Glissando: massive Tonhölzer, persönliche Gestaltung und von Bernadette Kerscher gespielte und getestete Instrumente."
+  },
+  "harfentypen": {
+    "title": "Harfentypen",
+    "description": "Form, Tonumfang und Halbtonmechanik bestimmen, wie sich ein Instrument spielt. Ein direkter Vergleich hilft mehr als ein Bild."
+  },
+  "home": {
+    "title": "Ein Zuhause für Ihren Klang",
+    "description": "Entdecken Sie Glissando in Röttenbach-Mühlstetten: Harfen, persönliche Beratung, Vermietung, Werkstatt sowie Noten und Zubehör."
+  },
+  "impressum": {
+    "title": "Impressum",
+    "description": "Impressum und weiterführende Informationen von Glissando, Fachzentrum für Harfe in Röttenbach."
+  },
+  "kontakt": {
+    "title": "Kontakt & Anfahrt",
+    "description": "Besuchen Sie Glissando: Heidecker Straße 4, 91187 Röttenbach-Mühlstetten. Telefon 09172 669211. Beratung und Besuche persönlich abstimmen."
+  },
+  "kunden": {
+    "title": "Unsere Kunden",
+    "description": "Vom ersten Ton bis zum professionellen Einsatz: Glissando begleitet Menschen, Musikschulen und Ensembles mit unterschiedlichen Anforderungen."
+  },
+  "kurse": {
+    "title": "Harfenkurse & Schnupperwochenenden",
+    "description": "Harfe kennenlernen mit den Glissando-Schnupperkursen. Erste Schritte in einer Anfängergruppe und aktuelle Kurstermine auf harfelernen.de."
+  },
+  "mietprogramm": {
+    "title": "Harfe mieten",
+    "description": "Das flexible Glissando-Mietprogramm: Hakenharfen für Kinder und Erwachsene, persönliche Instrumentenauswahl und individuelle Konzertmiete auf Anfrage."
+  },
+  "portfolio": {
+    "title": "Portfolio unserer Manufaktur",
+    "description": "Originalinstrumente aus der Harfenmanufaktur Bernadette Kerscher: Beryll, Azurit, Turmalin und Jade. Einblicke in Form, Material und Klang."
+  },
+  "preislisten": {
+    "title": "Preislisten",
+    "description": "Original-Preislisten der Harfenmanufaktur Bernadette Kerscher, Salvi und Lyon & Healy. Preise und Gültigkeit bitte bestätigen lassen."
+  },
+  "service": {
+    "title": "Service & Werkstatt",
+    "description": "Harfenservice, Reparatur und persönliche Beratung bei Glissando in Röttenbach-Mühlstetten."
+  },
+  "shop": {
+    "title": "Glissando Shop",
+    "description": "Harfennoten, Saiten, Zubehör und CDs entdecken. Produkte, Preise und Kaufabschluss im bestehenden Glissando-Shop."
+  },
+  "team": {
+    "title": "Das Glissando Team",
+    "description": "Bernadette, Mathis, Jan-Philipp und Wolfgang Kerscher sowie das Büro- und Werkstattteam von Glissando kennenlernen."
+  },
+  "ueber-uns": {
+    "title": "Über Glissando",
+    "description": "Lernen Sie Glissando kennen – das Fachzentrum für Harfe in Röttenbach-Mühlstetten mit Leidenschaft für Instrumente und persönliche Beratung."
+  },
+  "widerruf": {
+    "title": "Widerruf",
+    "description": "Widerruf und weiterführende Informationen von Glissando, Fachzentrum für Harfe in Röttenbach."
+  }
+}
